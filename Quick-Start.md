@@ -1,5 +1,5 @@
 ## Prerequisites
-To jump right into using Rusty-VM you need the VM itself, the seperate GPU program and the RvmASM assembler. To get all of these, you have two options:
+To jump right into using Rusty-VM you need the VM itself and the RvmASM assembler. To get all of these, you have two options:
 1. [Build from source](#Build_from_source)
 2. [Use prebuilt binaries](#Use_prebuilt_binaries)
 

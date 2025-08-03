@@ -19,7 +19,7 @@ cargo install --path .
 ```
 You can now use the ```rvmasm``` command to build a ROM file from any ```.rvmasm``` input file like this:
 ```shell
-rvmasm <filename>.rvmasm ROM
+rvmasm <filename>.rvmasm ROM.bin
 ```
 The first argument is the path to the code file and the second argument is the path to the output file. Make sure the destination of the output file is inside the repository root, otherwise the VM will fail to find it.
 
@@ -36,8 +36,8 @@ Using prebuilt binaries is pretty straightforward: Download the latest version f
 
 In your terminal, navigate to the root of the ```Rusty-VM``` folder and run:
 ```shell
-./rvmasm <filename>.rvmasm ROM      # For Linux
-rvmasm.exe <filename>.rvmasm ROM    # For Windows
+./rvmasm <filename>.rvmasm ROM.bin      # For Linux
+rvmasm.exe <filename>.rvmasm ROM.bin    # For Windows
 ```
 This will build a ROM file from the RvmASM code.
 

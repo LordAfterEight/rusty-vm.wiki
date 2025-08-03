@@ -6,7 +6,8 @@ To jump right into using Rusty-VM you need the VM itself, the seperate GPU progr
 ## Build from source <a name="Build_from_source"></a>
 First you'll need to install Rust and cargo. Do this by running
 ```shell
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh    # For Linux
+winget install rustup    # For Windows
 ```
 Then clone the Rusty-VM repository and ```cd``` into it. When you did that, you should now be in the root of the repository. Build the VM programs by running
 ```shell

@@ -22,7 +22,7 @@ rvmasm <filename>.rvmasm ROM
 ```
 The first argument is the path to the code file and the second argument is the path to the output file. Make sure the destination of the output file is inside the repository root, otherwise the VM will fail to find it.
 
-##### Note: If you don't feel like writing your own RvmASM code, you can use one of the examples in the ```examples``` folder in the repository root
+**Note: If you don't feel like writing your own RvmASM code, you can use one of the examples in the ```examples``` folder in the repository root**
 
 Now, after doing all of this, you can simply start the VM by running
 ```shell
@@ -40,6 +40,6 @@ rvmasm.exe <filename>.rvmasm ROM    # For Windows
 ```
 This will build a ROM file from the RvmASM code.
 
-##### Note: If you don't feel like writing your own RvmASM code, you can use one of the examples in the ```examples``` folder in the repository root
+**Note: If you don't feel like writing your own RvmASM code, you can use one of the examples in the ```examples``` folder in the repository root**
 
 Finally, to start the VM, simply run the ```run``` executable by double clicking it or launching it from the terminal. This should start the CPU process, which again spawns a GPU process. A window with the name "Rusty-VM" should pop up and, depending on the code, text will appear on it

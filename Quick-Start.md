@@ -31,7 +31,7 @@ cargo run --release
 ```
 in the repository root. This should start the CPU process, which again spawns a GPU process. A window with the name "Rusty-VM" should pop up and, depending on the code, text will appear on it
 
-## Use prebuilt binaries <a name="Use_brebuilt_binaries"></a>
+## Use prebuilt binaries <a name="Use_brebuilt_binaries"></a> (Not possible yet)
 Using prebuilt binaries is pretty straightforward: Download the latest version for your operating system from the releases tab and unpack it somewhere. Inside you will find an executable called ```run```, an executable called ```rvmasm```, a folder called ```gpu```, an empty ROM file and an empty RvmASM file.
 
 In your terminal, navigate to the root of the ```Rusty-VM``` folder and run:
